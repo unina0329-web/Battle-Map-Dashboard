@@ -4,9 +4,8 @@
 
 ## 사용 방법
 
-1. `BATTLE MAP DASHBOARD ver 3.html` 파일을 내려받습니다. (파일을 누른 뒤 오른쪽 위 다운로드 버튼)
-2. 내려받은 파일을 Chrome이나 Edge로 엽니다.
-3. 인터넷 연결이나 설치 없이 파일 하나로 동작합니다.
+- 바로 열기: https://unina0329-web.github.io/Battle-Map-Dashboard/
+- 파일로 쓰기: `BATTLE MAP DASHBOARD ver 3.html`을 내려받아(파일을 누른 뒤 오른쪽 위 다운로드 버튼) Chrome이나 Edge로 엽니다. 인터넷 연결이나 설치 없이 파일 하나로 동작합니다.
 
 ## 주요 기능
 
